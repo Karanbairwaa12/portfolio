@@ -41,18 +41,9 @@ const Work = () => {
             <div className="pro_1">
                 <div className="pro_name">
                     <h1>
-                        <a href="/about">Netflix</a>
+                        <a href="https://music-concert.netlify.app/">Music Concert Booking</a>
                     </h1>
-                    <span>It is a Demo</span>
-                </div> 
-            </div>
-            
-            <div className="pro_1">
-                <div className="pro_name">
-                    <h1>
-                        <a href="/">Ecommerce</a>
-                    </h1>
-                    <span>I will Update soon</span>
+                    <span>This is the Website where you can buy concert tickets</span>
                 </div> 
             </div>
             
